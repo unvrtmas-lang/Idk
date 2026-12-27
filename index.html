@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#b9e6e5" />
+  <title>Stillwater — A little fishing game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="world" aria-label="A peaceful 3D-style lake fishing game"></canvas>
+    <div class="grain"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Stillwater home"><span class="brand-icon">◒</span> STILLWATER <span class="brand-sub">FISHING CLUB</span></a>
+      <div class="top-right"><span class="weather"><i>☀</i> CLEAR SKIES</span><span class="clock"><b id="time">07:42</b> AM</span><button class="sound-btn" id="sound" aria-label="Toggle sound">♫</button></div>
+    </header>
+    <section class="location"><div class="eyebrow"><span></span> YOUR QUIET CORNER</div><h1>Willowmere<br><em>Lake</em></h1><p>North shore · Early morning</p></section>
+    <div class="stats">
+      <div class="stat"><span class="stat-icon">◉</span><div><small>FISH CAUGHT</small><strong id="caught">00</strong></div></div>
+      <div class="stat"><span class="stat-icon weight">⚖</span><div><small>BEST CATCH</small><strong id="best">— <sup>lb</sup></strong></div></div>
+    </div>
+    <div class="toast" id="toast"><span class="toast-fish">✦</span><span id="toastText">A little one!</span></div>
+    <div class="cast-meter" id="castMeter"><div class="meter-label">CAST POWER</div><div class="meter-track"><div class="meter-fill" id="meterFill"></div><span class="meter-mark"></span></div><div class="meter-hint">RELEASE TO CAST</div></div>
+    <div class="bottom-ui">
+      <div class="inventory"><div class="bait-icon">🪱</div><div><small>ON THE HOOK</small><strong>Wiggly worm</strong></div><span class="pill">× <b id="baitCount">8</b></span></div>
+      <button class="action" id="action"><span class="action-symbol">↗</span><span class="action-copy"><b id="actionTitle">CAST LINE</b><small id="actionHint">CLICK OR PRESS SPACE</small></span><span class="action-key">SPACE</span></button>
+      <div class="tip"><span>✦</span><p id="tipText">Wait for a nibble, then reel it in!</p></div>
+    </div>
+    <div class="bite-alert" id="biteAlert"><span class="alert-dot"></span> A FISH IS NIBBLING! <span class="alert-key">REEL!</span></div>
+    <div class="catch-card" id="catchCard"><span class="catch-star">✦</span><div class="catch-copy"><small>YOU CAUGHT A</small><b id="fishName">Golden perch</b><span id="fishSize">1.4 lb · Common</span></div><button id="release" aria-label="Release fish">↗</button></div>
+    <div class="corner-note">A MOMENT TO YOURSELF <span>·</span> EST. 2024</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
